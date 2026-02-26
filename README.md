@@ -1,6 +1,6 @@
-# LeetCode Patterns (Final)
+# LeetCode Patterns
 
-A senior-engineer cheat sheet for common LeetCode patterns: recognition triggers, templates, pitfalls, and examples — plus a printable quick reference PDF.
+A senior-engineer cheat sheet for common LeetCode patterns: recognition triggers, templates, pitfalls, and examples - plus a printable quick reference PDF.
 
 ## Quick Reference
 - Printable PDF: `resources/leetcode-patterns-quick-reference.pdf`

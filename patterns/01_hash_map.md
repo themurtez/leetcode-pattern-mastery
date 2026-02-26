@@ -67,7 +67,7 @@ Typically: **O(n)** time, **O(n)** space.
 
 ## Pitfalls
 - Avoid using the same element twice (check before storing).
-- For counting, duplicates are expected—use a frequency map.
+- For counting, duplicates are expected-use a frequency map.
 - For “unique pairs”, you may need a set of normalized pairs or sort + two pointers.
 
 ## Common LeetCode examples
